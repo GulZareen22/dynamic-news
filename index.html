@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global News Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Global News Hub</h1>
+            <p class="tagline">Stay updated with the latest news from around the world</p>
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search for news...">
+                <button id="search-btn"><i class="fas fa-search"></i> Search</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="filter-container">
+            <button class="filter-btn active" data-category="general">General</button>
+            <button class="filter-btn" data-category="business">Business</button>
+            <button class="filter-btn" data-category="technology">Technology</button>
+            <button class="filter-btn" data-category="entertainment">Entertainment</button>
+            <button class="filter-btn" data-category="health">Health</button>
+            <button class="filter-btn" data-category="science">Science</button>
+            <button class="filter-btn" data-category="sports">Sports</button>
+        </div>
+
+        <div id="news-container" class="news-grid">
+            <div class="loading">
+                <i class="fas fa-spinner fa-spin"></i> Loading latest news...
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>Global News Hub &copy; 2025 - Your trusted source for the latest news</p>
+            <p>This website uses the <a href="https://newsapi.org/" target="_blank">News API</a> to bring you the most current articles</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
